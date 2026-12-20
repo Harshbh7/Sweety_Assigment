@@ -199,7 +199,7 @@ export function DashboardPage() {
             <button
               type="button"
               onClick={() => handleOpenAdd()}
-              className="btn-mysugr h-11 px-5 text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-card"
+              className="btn-brand h-11 px-5 text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-card"
             >
               <Plus className="w-4 h-4" />
               <span>Add reading</span>

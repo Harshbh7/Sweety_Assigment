@@ -255,7 +255,7 @@ export function AuthPage({ initialMode = 'login', onModeChange, onBackHome }) {
             <button
               type="submit"
               disabled={submitting}
-              className="btn-mysugr w-full h-11 text-sm disabled:opacity-60 shadow-xs"
+              className="btn-brand w-full h-11 text-sm disabled:opacity-60 shadow-xs"
             >
               {submitting
                 ? mode === 'login'

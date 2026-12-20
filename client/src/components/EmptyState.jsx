@@ -20,7 +20,7 @@ export function EmptyState({ title, description, actionLabel, onAction }) {
         <button
           type="button"
           onClick={onAction}
-          className="mt-4 btn-mysugr inline-flex items-center gap-1.5 px-4 py-2 text-xs"
+          className="mt-4 btn-brand inline-flex items-center gap-1.5 px-4 py-2 text-xs"
         >
           <Plus className="w-3.5 h-3.5" />
           <span>{actionLabel}</span>

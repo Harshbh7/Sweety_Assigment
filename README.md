@@ -1,6 +1,6 @@
 # Sweety
 
-A modern, friendly blood glucose tracker built with **React (Vite)**, **Tailwind CSS**, **Framer Motion**, **Embla Carousel**, **Recharts**, **Express.js**, and **PostgreSQL**. Inspired by the bright, approachable palette and color-coded status clarity of [mySugr](https://www.mysugr.com/).
+A modern, friendly blood glucose tracker built with **React (Vite)**, **Tailwind CSS**, **Framer Motion**, **Embla Carousel**, **Recharts**, **Express.js**, and **PostgreSQL**.
 
 ---
 
@@ -119,7 +119,7 @@ Sweety/
     ├── index.html                  # Google Fonts (Nunito Sans & Roboto)
     ├── package.json
     ├── postcss.config.js
-    ├── tailwind.config.js          # mySugr-inspired color tokens & font stack
+    ├── tailwind.config.js          # Custom color tokens & font stack
     ├── vite.config.js              # Dev server & /api proxy
     ├── public/
     │   └── images/

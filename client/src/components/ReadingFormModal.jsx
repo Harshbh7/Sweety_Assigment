@@ -290,7 +290,7 @@ export function ReadingFormModal({
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="btn-mysugr px-5 py-2.5 text-xs disabled:opacity-60 shadow-xs"
+                  className="btn-brand px-5 py-2.5 text-xs disabled:opacity-60 shadow-xs"
                 >
                   {submitting ? 'Saving…' : isEditing ? 'Save changes' : 'Save reading'}
                 </button>

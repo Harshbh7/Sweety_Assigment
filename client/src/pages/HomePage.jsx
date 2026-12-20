@@ -292,7 +292,7 @@ export function HomePage({ onNavigateAuth }) {
             <button
               type="button"
               onClick={() => onNavigateAuth('register')}
-              className="btn-mysugr px-5 py-2 text-xs sm:text-sm"
+              className="btn-brand px-5 py-2 text-xs sm:text-sm"
             >
               Get started
             </button>
@@ -321,7 +321,7 @@ export function HomePage({ onNavigateAuth }) {
                   <button
                     type="button"
                     onClick={() => onNavigateAuth('register')}
-                    className="btn-mysugr h-12 px-7 text-sm shadow-card"
+                    className="btn-brand h-12 px-7 text-sm shadow-card"
                   >
                     Create free account
                   </button>
@@ -927,7 +927,7 @@ export function HomePage({ onNavigateAuth }) {
                     setAboutOpen(false);
                     onNavigateAuth('register');
                   }}
-                  className="btn-mysugr px-5 py-2 text-xs"
+                  className="btn-brand px-5 py-2 text-xs"
                 >
                   Create account
                 </button>
