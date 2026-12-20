@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Nunito Sans', Roboto, system-ui, -apple-system, sans-serif;
+    background-color: #fafafa;
+    color: #101828;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #fafafa;
+    color: #101828;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  a:focus-visible {
+    outline: 2px solid #72941f;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .journal-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(16, 24, 40, 0.04);
+  }
+
+  .journal-card-interactive {
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 180ms ease;
+  }
+
+  .journal-card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: #d1d5dc;
+    box-shadow: 0 10px 24px rgba(43, 56, 12, 0.09), 0 2px 6px rgba(16, 24, 40, 0.04);
+  }
+
+  .btn-mysugr {
+    background-color: #8eb927;
+    color: #2b380c;
+    font-weight: 700;
+    border-radius: 9999px;
+    transition: background-color 160ms ease, transform 160ms ease;
+  }
+
+  .btn-mysugr:hover {
+    background-color: #72941f;
+    color: #ffffff;
+  }
+}
+
+.tabular-nums-mono {
+  font-family: Roboto, 'Nunito Sans', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-editorial {
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
