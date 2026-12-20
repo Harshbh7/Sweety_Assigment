@@ -61,7 +61,7 @@ A modern, friendly blood glucose tracker built with **React (Vite)**, **Tailwind
 | **Typography & Palette** | `Nunito Sans` + `Roboto` (`tabular-nums`), `#8EB927` / `#2B380C` / `#EEF5DF` / `#1E98A6` / `#E86A0F` / `#C89D00` / `#CC463E` |
 | **Backend** | Node.js, Express.js, JWT (`HS256`), `bcryptjs`, `helmet`, `cors`, `cookie-parser`, `express-rate-limit`, Zod |
 | **Database** | PostgreSQL (`pg` pool with parameterized queries, SQL migrations) |
-| **Testing** | Jest + Supertest (backend API & security tests), Node built-in test runner (client validation tests) |
+| **Testing** | Jest + Supertest (backend API & security tests), Vitest + React Testing Library (reading form tests), Node test runner (client validation tests) |
 
 ---
 
@@ -143,6 +143,8 @@ Sweety/
         │   ├── HomePage.jsx        # Landing page, carousels, phone mockup, user stories
         │   ├── AuthPage.jsx        # Split-screen Sign in / Create account page
         │   └── DashboardPage.jsx   # Main glucose tracking dashboard
+        ├── test/
+        │   └── setup.js            # Vitest + jest-dom setup
         └── components/
             ├── AnimatedNumber.jsx
             ├── BrandMark.jsx
@@ -152,6 +154,7 @@ Sweety/
             ├── InsightsCarousel.jsx
             ├── KpiCardBox.jsx
             ├── ReadingFormModal.jsx
+            ├── ReadingFormModal.test.jsx  # React Testing Library form tests
             ├── SlotCardsGrid.jsx
             ├── StatusBadge.jsx
             ├── TopBar.jsx
@@ -242,8 +245,8 @@ npm test
 Or individually:
 
 ```bash
-npm --prefix server test   # 4 suites, 23 tests
-npm --prefix client test   # 7 validation tests
+npm --prefix server test   # 4 suites, 23 Jest + Supertest tests
+npm --prefix client test   # 7 validation tests + 6 React Testing Library tests
 ```
 
 Backend API tests mock `server/db/pool.js` so they run reliably without a live database.
@@ -274,7 +277,7 @@ Backend API tests mock `server/db/pool.js` so they run reliably without a live d
 | --- | --- | --- |
 | Missing glucose value | `Please enter a glucose value.` | `400` |
 | Non-integer or outside 40–600 | `Value must be between 40 and 600 mg/dl.` | `400` |
-| Duplicate slot for the same date | `You already have an [Slot Name] reading for this date.` | `409` |
+| Duplicate slot for the same date | `You already have a/an [Slot Name] reading for this date.` | `409` |
 | More than 4 readings for one date | `You can add only 4 readings per day.` | `409` |
 | Future date | `Date cannot be in the future.` | `400` |
 
