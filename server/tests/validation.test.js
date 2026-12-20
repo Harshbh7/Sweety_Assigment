@@ -56,7 +56,7 @@ describe('Validation rules and date helpers', () => {
       'You already have an After lunch reading for this date.'
     );
     expect(ERRORS.duplicateSlot('morning_fasting')).toBe(
-      'You already have an Morning (fasting) reading for this date.'
+      'You already have a Morning (fasting) reading for this date.'
     );
   });
 

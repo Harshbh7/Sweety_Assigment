@@ -16,8 +16,11 @@ export const ERRORS = {
   DATE_INVALID: 'Please enter a valid date.',
   SLOT_INVALID: 'Please select a time slot.',
   DAILY_LIMIT: 'You can add only 4 readings per day.',
-  duplicateSlot: (slot) =>
-    `You already have an ${SLOT_LABEL_MAP[slot] || slot} reading for this date.`,
+  duplicateSlot: (slot) => {
+    const label = SLOT_LABEL_MAP[slot] || slot;
+    const article = /^[aeiou]/i.test(label) ? 'an' : 'a';
+    return `You already have ${article} ${label} reading for this date.`;
+  },
 };
 
 export function validateReadingInput(
